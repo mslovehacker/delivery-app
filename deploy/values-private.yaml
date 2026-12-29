@@ -1,0 +1,5 @@
+# Private 클러스터 (nhn-nks-private) - Application delivery-private
+replicaCount: 1
+
+image:
+  tag: v1
