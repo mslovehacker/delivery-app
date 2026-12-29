@@ -2,4 +2,4 @@
 replicaCount: 1
 
 image:
-  tag: "c986c36"
+  tag: "25a4351"
