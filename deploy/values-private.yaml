@@ -2,4 +2,4 @@
 replicaCount: 1
 
 image:
-  tag: v1
+  tag: b26da99
