@@ -35,6 +35,6 @@ jobs:
             echo "더 최신 app 변경이 있어 태그를 갱신하지 않습니다"
             exit 0
           fi
-          sed -i "s|^  tag:.*|  tag: ${TAG}|" deploy/values-dev.yaml deploy/values-private.yaml
+          sed -i "s|^  tag:.*|  tag: \"${TAG}\"|" deploy/values-dev.yaml deploy/values-private.yaml
           git diff --quiet || git commit -am "chore(dev,private): update image tag to ${TAG}"
           git push
