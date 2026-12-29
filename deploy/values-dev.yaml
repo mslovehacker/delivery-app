@@ -2,4 +2,4 @@
 replicaCount: 3
 
 image:
-  tag: "29453e8"
+  tag: "c986c36"
