@@ -2,4 +2,4 @@
 replicaCount: 3
 
 image:
-  tag: "0922039"
+  tag: "6f4a5ec"
