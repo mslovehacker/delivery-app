@@ -2,4 +2,4 @@
 replicaCount: 1
 
 image:
-  tag: "8b30b8a"
+  tag: "557eb2b"
